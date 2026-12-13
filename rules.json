@@ -74,5 +74,11 @@
   },
   "energy": {
     "settle_days": 7
+  },
+  "mail": {
+    "from_email": "no-reply@bytenex.net",
+    "from_name": "CryizEr",
+    "subject": "رمز الوصول · CryizEr",
+    "line": "رمز الوصول الخاص بك: {code}\nصالح {days} أيام · رمز واحد فقط · تفقّد البريد المزعج أيضاً.\n\nCryizEr"
   }
 }
