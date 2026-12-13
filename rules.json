@@ -65,5 +65,11 @@
     "grace_days": 2,
     "price_kind": "G",
     "price_n": 1
+  },
+  "splits": {
+    "house_share": 0.6,
+    "roles": {
+      "topup": 1.0
+    }
   }
 }
