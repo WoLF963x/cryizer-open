@@ -1,0 +1,62 @@
+{
+  "_note": "Data only. Every number the owner can change lives here (later: owner panel).",
+  "otp": {
+    "digits": 6,
+    "ttl_days": 3,
+    "max_tries": 5
+  },
+  "access": {
+    "days": 30,
+    "last_day_hours": 24
+  },
+  "vault": {
+    "size": 20
+  },
+  "standing": {
+    "w_silver": 1,
+    "w_gold": 5,
+    "w_wolves": 8,
+    "w_laurels": 2
+  },
+  "assets": {
+    "s_min": 73,
+    "fee_f": 0.3,
+    "laurels_per_approval": 3,
+    "max_coach_rounds": 3
+  },
+  "leaderboard": {
+    "top_n": 10
+  },
+  "countries": [
+    "SY",
+    "DE",
+    "IQ",
+    "JO",
+    "TR",
+    "SE"
+  ],
+  "trust": {
+    "bind_amount": 5,
+    "bind_asset": "UNIT",
+    "rate_table": {
+      "UNIT": 1
+    },
+    "gold_per_approval": 1,
+    "wolves_per_recruit": 1
+  },
+  "roster": {
+    "units": [
+      "home",
+      "work",
+      "mobile"
+    ],
+    "net_flag_at": 3
+  },
+  "matrix": {
+    "anchor_every": 50,
+    "notice_days": 7
+  },
+  "border": {
+    "factor": 1
+  }
+}
