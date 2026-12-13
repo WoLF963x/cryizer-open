@@ -71,5 +71,8 @@
     "roles": {
       "topup": 1.0
     }
+  },
+  "energy": {
+    "settle_days": 7
   }
 }
