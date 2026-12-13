@@ -58,5 +58,12 @@
   },
   "border": {
     "factor": 1
+  },
+  "pack": {
+    "key_days": 7,
+    "window_days": 1,
+    "grace_days": 2,
+    "price_kind": "G",
+    "price_n": 1
   }
 }
